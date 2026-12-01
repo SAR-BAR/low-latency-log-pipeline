@@ -15,8 +15,8 @@ target/
 # Runtime data (never commit)
 *.journal
 *.shm
-data/
-journal/
+/data/
+/journal/
 
 # Secrets
 .env
